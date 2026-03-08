@@ -13,7 +13,7 @@ Suite completa para gestionar yt-dlp y descargar audio/video de YouTube de forma
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/TU_USUARIO/download_yt-dlp.git
+git clone https://github.com/ssnkcode/download_yt-dlp.git
 cd download_yt-dlp
 
 # Ejecutar el núcleo
